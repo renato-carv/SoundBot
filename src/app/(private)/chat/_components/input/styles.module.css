@@ -1,0 +1,112 @@
+/* app/(private)/chat/_components/input/styles.module.css */
+.container {
+  background: transparent;
+  backdrop-filter: blur(10px);
+  padding: 20px;
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.form {
+  display: flex;
+  align-items: center;
+}
+
+.inputContainer {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 12px 60px 12px 20px;
+  transition: all 0.3s ease;
+}
+
+.inputContainer:focus-within {
+  border-color: #a855f7;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.textarea {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  resize: none;
+  min-height: 20px;
+  max-height: 120px;
+  line-height: 1.5;
+  padding: 0;
+}
+
+.textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ec4899; /* Rosa mais escuro */
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.button:hover:not(:disabled) {
+  background: #f472b6; /* Rosa um pouco mais claro no hover */
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.icon {
+  font-size: 14px;
+  margin-left: 1px; /* Ajuste fino para centralizar */
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+  
+  .inputContainer {
+    padding: 10px 50px 10px 16px;
+  }
+  
+  .button {
+    width: 28px;
+    height: 28px;
+    right: 6px;
+    bottom: 6px;
+  }
+  
+  .icon {
+    font-size: 12px;
+  }
+}

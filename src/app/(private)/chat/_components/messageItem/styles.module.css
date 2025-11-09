@@ -1,0 +1,67 @@
+.message {
+  display: flex;
+  gap: 12px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.user {
+  justify-content: flex-end;
+}
+
+.assistant {
+  justify-content: flex-start;
+}
+
+.bubble {
+  max-width: 70%;
+  padding: 12px 16px;
+  border-radius: 18px;
+  position: relative;
+}
+
+.userBubble {
+  background: linear-gradient(135deg, #ec4899 0%, #a855f7 100%);
+  border-bottom-right-radius: 6px;
+}
+
+.assistantBubble {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom-left-radius: 6px;
+}
+
+.content {
+  margin: 0;
+  color: white;
+  font-size: 14px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.assistantBubble .content {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.time {
+  margin-top: 4px;
+  display: block;
+  font-size: 10px;
+  opacity: 0.6;
+  text-align: right;
+}
+
+.assistantBubble .time {
+  text-align: left;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,12 @@
+.container {
+  height: 100vh; /* ocupa 100% da tela */
+  background: #120f20;
+  display: flex;
+  flex-direction: column;
+}
+
+/* garante que o meio (lista de mensagens) ocupe o espaço entre header e input */
+.container > :nth-child(2) {
+  flex: 1;
+  overflow-y: auto; /* scroll só na área de mensagens */
+}
