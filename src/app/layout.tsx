@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   title: "SoundBot",
   description: "Descubra seus sons favoritos",
   icons: {
-    icon: "/logo.ico",
+    icon: "/assets/favicon.ico",
   },
 };
 
